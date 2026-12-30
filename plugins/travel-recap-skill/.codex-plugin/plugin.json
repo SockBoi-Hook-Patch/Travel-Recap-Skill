@@ -1,0 +1,6 @@
+{
+ "name":"travel-recap-skill","version":"1.0.0",
+ "description":"Review trips worldwide and render beat-synced vertical map videos.",
+ "skills":"./skills/",
+ "interface":{"displayName":"Travel-Recap-Skill","shortDescription":"Make vertical travel videos from your trips and music","category":"Productivity","defaultPrompt":["Review my travel history and build a map recap to my music."]}
+}
