@@ -1,0 +1,6 @@
+**
+!plugins/
+!plugins/travel-recap-skill/
+!plugins/travel-recap-skill/skills/
+!plugins/travel-recap-skill/skills/travel-recap-skill/
+!plugins/travel-recap-skill/skills/travel-recap-skill/**

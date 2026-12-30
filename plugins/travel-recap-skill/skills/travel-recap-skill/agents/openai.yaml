@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel-Recap-Skill"
+  short_description: "Turn trips worldwide into beat-synced map stories"
+  default_prompt: "Use $travel-recap-skill to review my trips, match my music and render a vertical map video."

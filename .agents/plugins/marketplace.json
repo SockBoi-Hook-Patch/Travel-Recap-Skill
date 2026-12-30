@@ -1,0 +1,5 @@
+{
+  "name":"travel-recap-skill-local",
+  "interface":{"displayName":"Travel-Recap-Skill"},
+  "plugins":[{"name":"travel-recap-skill","source":{"source":"local","path":"./plugins/travel-recap-skill"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]
+}

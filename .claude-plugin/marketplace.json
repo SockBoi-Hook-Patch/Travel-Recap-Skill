@@ -1,0 +1,1 @@
+{"name":"travel-recap-skill-local","owner":{"name":"Travel-Recap-Skill contributors"},"plugins":[{"name":"travel-recap-skill","source":"./plugins/travel-recap-skill","description":"Turn your trip history and music into a vertical travel map.","version":"1.0.0"}]}
